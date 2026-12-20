@@ -1,0 +1,29 @@
+# Python / env
+.venv/
+**/__pycache__/
+.pytest_cache/
+
+# Node: playwright-core lives here, and `npm install` recreates the whole tree
+node_modules/
+
+# make-me-a-hanzi stroke data, fetched by scripts/fetch_hanzi.sh
+data/
+
+# cached, ASR-verified TTS takes
+**/.tts/
+
+# check_episode.py scratch: per-line clips and the decoded PCM dump
+.check_*.wav
+*.audio.wav
+*.audio.f32
+*.f32
+
+# local renders; episodes (and their media) live outside this repo
+*.mp4
+
+# editor / OS / agent leftovers
+.DS_Store
+.claude/
+.codex/
+.playwright/
+.vscode/

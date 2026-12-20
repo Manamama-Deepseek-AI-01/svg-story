@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svgstory"
+version = "0.1.0"
+description = "Animated SVG cartoons with voices and sound, as code in one self-contained file"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "fonttools>=4"]
+keywords = ["svg", "animation", "codeaudio", "tts", "lip-sync", "cartoon"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["svgstory"]
+
+[tool.setuptools.package-data]
+svgstory = ["*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
